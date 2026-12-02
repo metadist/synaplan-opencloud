@@ -12,9 +12,16 @@
 #
 # CLOUD_FILES_ENABLED turns on Synaplan's state of cloud files, which the
 # bird on a searchable file shows.
+#
+# The Synaplan test stack publishes its API on loopback. This service calls
+# it at host.docker.internal:8001, and on Linux that name is the Docker host
+# gateway, which cannot open a 127.0.0.1 port. Publish 8001 on every
+# interface for this stack only.
 
 services:
   app_test:
+    ports: !override
+      - '0.0.0.0:8001:80'
     environment:
       PLATFORM_LINKS_OIDC_CLOUD_TYPE: opencloud
       PLATFORM_LINKS_OIDC_CLOUD_URL: https://host.docker.internal:9200
