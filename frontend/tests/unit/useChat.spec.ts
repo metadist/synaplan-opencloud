@@ -23,7 +23,7 @@ function host(resourceId?: string) {
     defineComponent({
       setup() {
         chat = useChat(resourceId)
-        return () => null
+        return (): null => null
       }
     })
   )
