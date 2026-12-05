@@ -20,8 +20,8 @@ require (
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/nats-io/nats.go v1.56.0
 	github.com/oapi-codegen/runtime v1.9.1
-	github.com/opencloud-eu/opencloud v1.1.1-0.20261127154718-97c4288be8c3
-	github.com/opencloud-eu/reva/v3 v3.0.2-0.20261202154327-054d638a2e22
+	github.com/opencloud-eu/opencloud v1.1.1-0.20261204231629-cb928698a58e
+	github.com/opencloud-eu/reva/v3 v3.0.2-0.20261204154039-80d7b8e06fb8
 	github.com/spf13/cobra v1.10.2
 	google.golang.org/grpc v1.85.0
 )
@@ -179,7 +179,7 @@ require (
 	github.com/sethvargo/go-password v0.4.0 // indirect
 	github.com/sirupsen/logrus v1.10.2 // indirect
 	github.com/skeema/knownhosts v1.3.3 // indirect
-	github.com/spf13/pflag v1.0.10 // indirect
+	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/studio-b12/gowebdav v0.9.0 // indirect
 	github.com/theory/jsonpath v0.12.3 // indirect
 	github.com/tinylib/msgp v1.6.1 // indirect
@@ -214,7 +214,7 @@ require (
 	golang.org/x/exp v0.0.0-20260908205506-85c1c2202aba // indirect
 	golang.org/x/mod v0.43.0 // indirect
 	golang.org/x/net v0.63.0 // indirect
-	golang.org/x/oauth2 v0.37.0 // indirect
+	golang.org/x/oauth2 v0.38.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/term v0.48.0 // indirect
