@@ -21,7 +21,7 @@ require (
 	github.com/nats-io/nats.go v1.56.0
 	github.com/oapi-codegen/runtime v1.9.1
 	github.com/opencloud-eu/opencloud v1.1.1-0.20261127154718-97c4288be8c3
-	github.com/opencloud-eu/reva/v3 v3.0.2-0.20261202154327-054d638a2e22
+	github.com/opencloud-eu/reva/v3 v3.0.2-0.20261204154039-80d7b8e06fb8
 	github.com/spf13/cobra v1.10.2
 	google.golang.org/grpc v1.85.0
 )
