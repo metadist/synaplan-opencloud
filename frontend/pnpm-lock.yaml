@@ -66,8 +66,8 @@ importers:
         specifier: 6.0.3
         version: 6.0.3
       uuid:
-        specifier: 13.0.2
-        version: 13.0.2
+        specifier: 14.0.3
+        version: 14.0.3
       vite:
         specifier: 8.4.1
         version: 8.4.1(@types/node@26.6.11)(esbuild@0.27.7)(jiti@2.6.1)(yaml@2.8.3)
@@ -2764,12 +2764,8 @@ packages:
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
-  uuid@13.0.2:
-    resolution: {integrity: sha512-vzi9uRZ926x4XV73S/4qQaTwPXM2JBj6/6lI/byHH1jOpCzb0zDbfytgA9LcN/hzb2l7WQSQnxITOVx5un/wGw==}
-    hasBin: true
-
-  uuid@14.0.2:
-    resolution: {integrity: sha512-xZe/16rV4aa+HGSOCiY2YeLT1OybRLrrkL/Rqaq7p7GMVXjFh+6wN4oMYgjFmnSnhY8t6Xpdl2l9qmnHYuMHwQ==}
+  uuid@14.0.3:
+    resolution: {integrity: sha512-Sc5u1VVln93y1Xnz4R+CunOZc7R9LUcTmhj7Rc7Eg3HVcf7rVn2FOoa812fe0W8p3jD7xeoGSYbfqCGGH2B6xw==}
     hasBin: true
 
   vite@8.4.1:
@@ -3471,7 +3467,7 @@ snapshots:
       axios: 1.14.0
       fast-xml-parser: 5.11.2
       lodash-es: 4.18.1
-      uuid: 14.0.2
+      uuid: 14.0.3
       webdav: 5.11.0
       zod: 4.6.7
     transitivePeerDependencies:
@@ -3537,7 +3533,7 @@ snapshots:
       password-sheriff: 2.0.0
       pinia: 4.0.3(@vue/devtools-api@8.1.1)(typescript@6.0.3)(vue@3.5.46(typescript@6.0.3))
       qs: 6.15.0
-      uuid: 14.0.2
+      uuid: 14.0.3
       vue-concurrency: 5.0.3(vue@3.5.46(typescript@6.0.3))
       vue-inline-svg: 5.0.0(vue@3.5.46(typescript@6.0.3))
       vue-router: 5.0.4(@vue/compiler-sfc@3.5.46)(pinia@4.0.3(@vue/devtools-api@8.1.1)(typescript@6.0.3)(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))
@@ -3941,7 +3937,7 @@ snapshots:
     dependencies:
       '@tiptap/core': 3.31.4(@tiptap/pm@3.31.4)
       '@tiptap/pm': 3.31.4
-      uuid: 14.0.2
+      uuid: 14.0.3
 
   '@tiptap/extension-table@3.31.4(@tiptap/core@3.31.4(@tiptap/pm@3.31.4))(@tiptap/pm@3.31.4)':
     dependencies:
@@ -5718,9 +5714,7 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  uuid@13.0.2: {}
-
-  uuid@14.0.2: {}
+  uuid@14.0.3: {}
 
   vite@8.4.1(@types/node@26.6.11)(esbuild@0.27.7)(jiti@2.6.1)(yaml@2.8.3):
     dependencies:
