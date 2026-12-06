@@ -19,7 +19,7 @@ require (
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/nats-io/nats.go v1.56.0
-	github.com/oapi-codegen/runtime v1.9.1
+	github.com/oapi-codegen/runtime v1.10.0
 	github.com/opencloud-eu/opencloud v1.1.1-0.20261204231629-cb928698a58e
 	github.com/opencloud-eu/reva/v3 v3.0.2-0.20261204154039-80d7b8e06fb8
 	github.com/spf13/cobra v1.10.2
