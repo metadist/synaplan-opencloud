@@ -35,7 +35,7 @@
     "markdown-it": "15.0.3",
     "prettier": "3.10.1",
     "tailwindcss": "4.3.5",
-    "typescript": "6.0.3",
+    "typescript": "7.0.2",
     "uuid": "13.0.2",
     "vite": "8.4.1",
     "vitest": "5.1.2",
