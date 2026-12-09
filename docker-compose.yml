@@ -1,6 +1,6 @@
 services:
   opencloud:
-    image: opencloudeu/opencloud-rolling:9.2.0@sha256:99698aea6bd88cf28004c773941cf69e2d24da136a3a45f9819b90b60506d14d
+    image: opencloudeu/opencloud-rolling:9.3.0@sha256:2d3d00e9715293da453c06a5120624eb502fc78ecfe82226da6cb56ff0963278
     extra_hosts:
       - "host.docker.internal:host-gateway"
     entrypoint: /bin/sh
@@ -47,7 +47,7 @@ services:
       - traefik
 
   traefik:
-    image: traefik:v3.8.0@sha256:00c9734983e74ae35a1fc18eaee9e9da13f3dde95c4e45b3b8c3b60e0dbd2d17
+    image: traefik:v3.8.1@sha256:e7db1d52872c35deece0a5094549bd49ff8f63f940b88b92b9fc6a48a80c729a
     restart: unless-stopped
     entrypoint:
       - '/bin/sh'
