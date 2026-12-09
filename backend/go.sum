@@ -531,6 +531,8 @@ github.com/opencloud-eu/opencloud v1.1.1-0.20261205182142-3624f2d41a78 h1:zY3X6a
 github.com/opencloud-eu/opencloud v1.1.1-0.20261205182142-3624f2d41a78/go.mod h1:aFbT0MI12kb2sm48ecdi2zQPaOsFXACxAs7F12NFX7A=
 github.com/opencloud-eu/opencloud v1.1.1-0.20261207100206-1cc71b459130 h1:mx+S6O0C/UyBenIxRtcim+0G8qkqSLVzjFvibRMMZ6Q=
 github.com/opencloud-eu/opencloud v1.1.1-0.20261207100206-1cc71b459130/go.mod h1:aFbT0MI12kb2sm48ecdi2zQPaOsFXACxAs7F12NFX7A=
+github.com/opencloud-eu/opencloud v1.1.1-0.20261208231814-a12e55142892 h1:YbyioqzInG3CftWgLjTpzHsjQeI20eQut2SXSTJ/XiM=
+github.com/opencloud-eu/opencloud v1.1.1-0.20261208231814-a12e55142892/go.mod h1:qbgzp5vEtAkUhz0VQw4lXpmQ7h6Er4jgla0KEyLQ6zI=
 github.com/opencloud-eu/reva/v3 v3.0.2-0.20261123100910-08f73d1b7690 h1:DJY7qmQoY4LVDyio5HuJnFj1lUyeirhB6ILaNFP4w9Q=
 github.com/opencloud-eu/reva/v3 v3.0.2-0.20261123100910-08f73d1b7690/go.mod h1:oqi8rN/Nt2v+Gn/dmY9p2Zct3VHrdvnYtqZWHrjij7M=
 github.com/opencloud-eu/reva/v3 v3.0.2-0.20261126092628-02d5d9ba9a18 h1:yXO3rKf82pb8oaRhokDLTjZWSqZpAHpdWtnT35y+Q5Q=
@@ -543,6 +545,8 @@ github.com/opencloud-eu/reva/v3 v3.0.2-0.20261204154039-80d7b8e06fb8 h1:+NZzb/w2
 github.com/opencloud-eu/reva/v3 v3.0.2-0.20261204154039-80d7b8e06fb8/go.mod h1:oqi8rN/Nt2v+Gn/dmY9p2Zct3VHrdvnYtqZWHrjij7M=
 github.com/opencloud-eu/reva/v3 v3.0.2-0.20261207152225-52b64c7b0c7f h1:QMbJcSqHj4w4TPBKWXSRwSfsSJe/9uckjtdJRhDeass=
 github.com/opencloud-eu/reva/v3 v3.0.2-0.20261207152225-52b64c7b0c7f/go.mod h1:oqi8rN/Nt2v+Gn/dmY9p2Zct3VHrdvnYtqZWHrjij7M=
+github.com/opencloud-eu/reva/v3 v3.1.0 h1:RaxUmkHpJZWqVffxcdPTq4PpLxwM4/Wc9cV7d1eZi6Q=
+github.com/opencloud-eu/reva/v3 v3.1.0/go.mod h1:oqi8rN/Nt2v+Gn/dmY9p2Zct3VHrdvnYtqZWHrjij7M=
 github.com/opentracing/opentracing-go v1.1.0/go.mod h1:UkNAQd3GIcIGf0SeVgPpRdFStlNbqXla1AfSYxPUl2o=
 github.com/oxtoacart/bpool v0.0.0-20190530202638-03653db5a59c h1:rp5dCmg/yLR3mgFuSOe4oEnDDmGLROTvMragMUXpTQw=
 github.com/oxtoacart/bpool v0.0.0-20190530202638-03653db5a59c/go.mod h1:X07ZCGwUbLaax7L0S3Tw4hpejzu63ZrrQiUe6W0hcy0=
