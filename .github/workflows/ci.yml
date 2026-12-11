@@ -16,8 +16,8 @@ env:
   # auto-updated by Renovate via the customManager defined in
   # renovate.json5. SYNAPLAN_REF is updated manually alongside the
   # digest when moving to a new synaplan release.
-  SYNAPLAN_REF: 04ade0ecd9fce7357f1c138bc87c84dfde7ecd64
-  SYNAPLAN_IMAGE_DIGEST: sha256:1b2b36b6c62c84ea98c5bd9780846c4bb7dbbe9007b979bd52e74d3a2c547d0a
+  SYNAPLAN_REF: 4908195e652609beccac284b9111a6c45c6f92d0
+  SYNAPLAN_IMAGE_DIGEST: sha256:b0cf800c68e7752db57846bd00326b0f13b8535970a6b8221eeeef8f44822712
 
 jobs:
   frontend:
