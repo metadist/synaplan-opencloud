@@ -20,8 +20,8 @@ require (
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/nats-io/nats.go v1.56.0
 	github.com/oapi-codegen/runtime v1.10.0
-	github.com/opencloud-eu/opencloud v1.1.1-0.20261208231814-a12e55142892
-	github.com/opencloud-eu/reva/v3 v3.1.0
+	github.com/opencloud-eu/opencloud v1.1.1-0.20261211231632-42a6cf2e35a9
+	github.com/opencloud-eu/reva/v3 v3.1.1-0.20261210151153-470481c2ef78
 	github.com/spf13/cobra v1.10.2
 	google.golang.org/grpc v1.85.1
 )
