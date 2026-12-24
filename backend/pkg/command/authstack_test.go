@@ -10,16 +10,16 @@ import (
 	"github.com/opencloud-eu/opencloud/pkg/account"
 	"github.com/opencloud-eu/opencloud/pkg/log"
 	"github.com/opencloud-eu/opencloud/pkg/middleware"
-	revactx "github.com/opencloud-eu/reva/v3/pkg/ctx"
-	revajwt "github.com/opencloud-eu/reva/v3/pkg/token/manager/jwt"
+	revactx "github.com/opencloud-eu/opencloud/reva/pkg/ctx"
+	revajwt "github.com/opencloud-eu/opencloud/reva/pkg/token/manager/jwt"
 
 	"github.com/metadist/synaplan-opencloud/internal/synaplanauth"
 )
 
 // OpenCloud's account middleware and this service must share reva's
-// context key. A digest bump that moves ExtractAccountUUID to a new
-// major of reva otherwise answers 401 ("no user in request context")
-// to every signed-in call.
+// context key. A digest bump that moves ExtractAccountUUID onto a
+// different reva copy otherwise answers 401 ("no user in request
+// context") to every signed-in call.
 func TestExtractAccountUUIDReachesSynaplanAuth(t *testing.T) {
 	const secret = "test-jwt-secret"
 	manager, err := revajwt.New(map[string]any{
@@ -40,10 +40,14 @@ func TestExtractAccountUUIDReachesSynaplanAuth(t *testing.T) {
 	}
 
 	var sawUser string
-	handler := middleware.ExtractAccountUUID(
+	accountUUID, err := middleware.ExtractAccountUUID(
 		account.Logger(log.NopLogger()),
 		account.JWTSecret(secret),
-	)(synaplanauth.Middleware(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+	)
+	if err != nil {
+		t.Fatal(err)
+	}
+	handler := accountUUID(synaplanauth.Middleware(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		user, ok := revactx.ContextGetUser(r.Context())
 		if !ok || user.GetId() == nil {
 			t.Error("reva user missing after both middlewares")

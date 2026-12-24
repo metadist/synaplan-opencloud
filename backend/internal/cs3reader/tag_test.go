@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	revactx "github.com/opencloud-eu/reva/v3/pkg/ctx"
+	revactx "github.com/opencloud-eu/opencloud/reva/pkg/ctx"
 )
 
 func TestTagSynaplanFileRecordsTheId(t *testing.T) {
