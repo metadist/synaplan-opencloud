@@ -17,7 +17,7 @@ import (
 	"github.com/opencloud-eu/opencloud/pkg/middleware"
 	"github.com/opencloud-eu/opencloud/pkg/runner"
 	"github.com/opencloud-eu/opencloud/pkg/version"
-	"github.com/opencloud-eu/reva/v3/pkg/rgrpc/todo/pool"
+	"github.com/opencloud-eu/opencloud/reva/pkg/rgrpc/todo/pool"
 
 	"github.com/metadist/synaplan-opencloud/internal/cs3permission"
 	"github.com/metadist/synaplan-opencloud/internal/cs3reader"
@@ -42,7 +42,7 @@ func Server(cfg *config.Config) *cobra.Command {
 		Use:   "server",
 		Short: fmt.Sprintf("start the %s service without runtime (unsupervised mode)", cfg.Service.Name),
 		PreRunE: func(cmd *cobra.Command, args []string) error {
-			return configlog.ReturnFatal(parser.ParseConfig(cfg))
+			return configlog.ReturnError(parser.ParseConfig(cfg))
 		},
 		RunE: func(cmd *cobra.Command, args []string) error {
 			logger := log.Configure(cfg.Service.Name, cfg.Commons, cfg.LogLevel)
@@ -162,6 +162,14 @@ func Server(cfg *config.Config) *cobra.Command {
 			}
 			go h.RunReconciler(ctx)
 
+			accountUUID, err := middleware.ExtractAccountUUID(
+				account.Logger(logger),
+				account.JWTSecret(cfg.TokenManager.JWTSecret),
+			)
+			if err != nil {
+				return err
+			}
+
 			mux := chi.NewMux()
 			mux.Use(
 				chimiddleware.RequestID,
@@ -170,10 +178,7 @@ func Server(cfg *config.Config) *cobra.Command {
 					version.GetString(),
 				),
 				middleware.Logger(logger),
-				middleware.ExtractAccountUUID(
-					account.Logger(logger),
-					account.JWTSecret(cfg.TokenManager.JWTSecret),
-				),
+				accountUUID,
 				middleware.Cors(
 					cors.Logger(logger),
 					cors.AllowedOrigins(cfg.HTTP.CORS.AllowedOrigins),

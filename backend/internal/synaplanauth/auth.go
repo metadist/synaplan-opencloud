@@ -33,7 +33,7 @@ import (
 	"net/http"
 	"strings"
 
-	revactx "github.com/opencloud-eu/reva/v3/pkg/ctx"
+	revactx "github.com/opencloud-eu/opencloud/reva/pkg/ctx"
 
 	"github.com/metadist/synaplan-opencloud/internal/synaplanapi"
 )
@@ -82,8 +82,9 @@ func CopyAuth(src, dst context.Context) context.Context {
 // depends on:
 //
 //  1. A reva user must be present in the request context. OpenCloud's
-//     ExtractAccountUUID stores that user with reva v3's context key,
-//     so this package imports reva v3 — a v2 read would reject every
+//     ExtractAccountUUID stores that user with the context key of the
+//     reva copy vendored in the OpenCloud module, so this package
+//     imports that same copy — a different reva read would reject every
 //     signed-in request. In production the OpenCloud proxy rejects
 //     unauthenticated requests before they ever reach us; this check
 //     still catches a misconfiguration and local setups that bypass
